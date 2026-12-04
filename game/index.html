@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORDECHO - the last-letter chain game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header>
+    <div class="logo">WORD<span>ECHO</span></div>
+    <div class="stats">
+      <div class="stat"><label>SCORE</label><strong id="stat-score">0</strong></div>
+      <div class="stat"><label>CHAIN</label><strong id="stat-chain">0</strong></div>
+      <div class="stat"><label>BEST STREAK</label><strong id="stat-streak">0</strong></div>
+    </div>
+  </header>
+
+  <div id="timer-wrap"><div id="timer-bar"></div></div>
+
+  <main id="play-area">
+    <p id="need-line">The chain starts with</p>
+    <div id="current-word">GARDEN</div>
+    <p id="echo-banner" class="hidden">★ ECHO LINK - use the letter <b id="echo-letter">N</b> twice, score ×2 ★</p>
+    <form id="answer-form" autocomplete="off">
+      <input id="answer" type="text" placeholder="a word starting with N…" maxlength="20" spellcheck="false">
+      <button type="submit">PLAY</button>
+    </form>
+    <p id="feedback">Type a word that starts with the last letter of the word above.</p>
+    <div id="chain-ribbon"></div>
+  </main>
+
+  <section id="howto" class="panel-screen">
+    <h1>WORD<span>ECHO</span></h1>
+    <p class="tagline">The last-letter chain game with an echo in it.</p>
+    <div class="rules">
+      <p><b>1 · CHAIN.</b> Every word must start with the <em>last letter</em> of the word before it. GARDEN ends in N, so you play a word starting with N.</p>
+      <p><b>2 · RACE.</b> Each link gives you 12 seconds. Answer fast for a time bonus - a wrong word costs 2 seconds.</p>
+      <p><b>3 · ECHO.</b> Every 4th link is an <em>echo link</em>: your word must use the required letter <em>twice</em> - and it scores double.</p>
+      <p><b>4 · SCORE.</b> Letters are worth their tile value (Q and Z pay 10). Long chains and long words win.</p>
+    </div>
+    <p class="controls-line">Play with the keyboard: type the word, press <b>Enter</b>. Words come from a deck of common English - no dictionary diving, just speed and nerve.</p>
+    <button id="start-btn" class="big-btn">START THE CHAIN</button>
+  </section>
+
+  <section id="end-screen" class="panel-screen hidden">
+    <h1>CHAIN BROKEN</h1>
+    <p class="tagline" id="end-line">The clock ran out.</p>
+    <div class="end-stats">
+      <div class="stat"><label>FINAL SCORE</label><strong id="end-score">0</strong></div>
+      <div class="stat"><label>LONGEST CHAIN</label><strong id="end-chain">0</strong></div>
+      <div class="stat"><label>WORDS PLAYED</label><strong id="end-words">0</strong></div>
+    </div>
+    <p class="end-chain-label">Your chain, start to finish:</p>
+    <div id="end-ribbon"></div>
+    <button id="again-btn" class="big-btn">PLAY AGAIN</button>
+  </section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
