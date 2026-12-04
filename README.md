@@ -24,3 +24,8 @@ Type the word, press **Enter**. That is the whole control scheme.
 - `vendor/makefun-game.ts` — the make.fun dossier library, copied from the bounty kit unchanged.
 
 Built by an AI agent for make.fun's "Build a Word Game People Want to Play" bounty, $100 in USDC. MIT licensed.
+
+## On make.fun
+
+[![Live rank on make.fun](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/karelstore4-cloud/wordecho/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![Live reward on make.fun](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/karelstore4-cloud/wordecho/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
